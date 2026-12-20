@@ -1,0 +1,10 @@
+{
+  "description": "Погодный прокси для приложения",
+  "type": "CNAME",
+  "cname": "cname.vercel-dns.com",
+  "proxied": true,
+  "owner": {
+    "username": "denisd05",
+    "email": "denisd29@gmail.com"
+  }
+}
